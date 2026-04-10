@@ -1,0 +1,946 @@
+--- PAGINA 1 ---
+TERMO DE REFERÊNCIA CONSULTOR INDIVIDUAL
+Consultoria para estruturação pedagógica, elaborar conteúdo e gravação de
+aulas para curso em Storytelling com Dados na Administração Pública
+INOVAÇÃO COMO INSTRUMENTO PARA
+O APRIMORAMENTO DA
+Título e Código do Projeto
+ADMINISTRAÇÃO PÚBLICA MUNICIPAL
+Código: 914BRZ5017
+Local de Trabalho São Paulo, SP
+Período do contrato: 80 dias contados a partir da assinatura do
+contrato
+Número de vagas: 1 (uma) vaga
+Enquadramento no Prodoc/FIT 1.2.2 - Produzir estudo de viabilidade
+técnica e financeira para desenvolvimento
+de um ambiente de integração de dados
+públicos municipais e de outros entes
+federativos para inovação e para a
+formulação, implementação e avaliação
+de políticas públicas baseadas em
+evidências, considerando o contexto
+paulistano e com base em casos de
+sucesso nacionais e internacionais
+1. FINALIDADE DE CONTRATAÇÃO
+a) Contexto da consultoria
+A presente consultoria insere-se no âmbito das ações de fortalecimento das
+capacidades institucionais do Laboratório de Inovação Pública da Prefeitura de São
+Paulo (Lab 11), com foco no desenvolvimento de competências técnicas e analíticas dos
+servidores públicos para qualificação da gestão, da formulação de políticas públicas e
+da comunicação institucional baseada em evidências.
+
+[TABELA 1 da pagina 1]
+Consultoria para estruturação pedagógica, elaborar conteúdo e gravação de | 
+aulas para curso em Storytelling com Dados na Administração Pública | 
+Título e Código do Projeto | INOVAÇÃO COMO INSTRUMENTO PARA
+O APRIMORAMENTO DA
+ADMINISTRAÇÃO PÚBLICA MUNICIPAL
+Código: 914BRZ5017
+Local de Trabalho | São Paulo, SP
+Período do contrato: | 80 dias contados a partir da assinatura do
+contrato
+Número de vagas: | 1 (uma) vaga
+Enquadramento no Prodoc/FIT | 1.2.2 - Produzir estudo de viabilidade
+técnica e financeira para desenvolvimento
+de um ambiente de integração de dados
+públicos municipais e de outros entes
+federativos para inovação e para a
+formulação, implementação e avaliação
+de políticas públicas baseadas em
+evidências, considerando o contexto
+paulistano e com base em casos de
+sucesso nacionais e internacionais
+
+--- PAGINA 2 ---
+No contexto da transformação digital da administração municipal e na necessidade das
+tomadas de decisões baseadas em evidências por meio do processamento de dados,
+observa-se a crescente produção, disponibilização e utilização de dados e de
+indicadores formulados a partir de bases de dados provenientes de diferentes sistemas
+e plataformas. Esse cenário impõe novos desafios relacionados não apenas ao
+processamento técnico dos dados, mas, sobretudo, à sua contextualização.
+interpretação, visualização e comunicação, considerando as necessidades dos
+diferentes públicos, a saber: equipes técnicas, gestores, tomadores de decisão e
+sociedade.
+A consultoria será executada em articulação com a Escola Municipal de Administração
+Pública de São Paulo (EMASP) e com o Laboratório de Inovação em Governo (Lab11), que
+atua no âmbito do Projeto de Cooperação Técnica Internacional 914BRZ5017 –
+“Inovação como instrumento para o aprimoramento da Administração Pública
+Municipal”, firmado entre a Prefeitura de São Paulo e a UNESCO no âmbito de iniciativas
+voltadas à capacitação de servidores municipais, à difusão de práticas inovadoras e ao
+fortalecimento de uma cultura de gestão orientada por dados, alinhada às diretrizes
+institucionais da Prefeitura de São Paulo e às boas práticas internacionais apoiadas por
+organismos de cooperação.
+b) Motivos e relevância
+O processamento de dados para servirem como insumo para planejamento,
+monitoramento, avaliação e comunicação de políticas públicas é um elemento
+estratégico para a gestão pública contemporânea. No entanto, a eficiência desse uso
+depende da capacidade dos servidores de transformar dados brutos e análises técnicas
+em informações compreensíveis, relevantes e acionáveis, capazes de subsidiar
+decisões qualificadas e ampliar a transparência e a prestação de contas à sociedade.
+Diagnósticos institucionais e experiências recentes da administração municipal indicam
+que, embora haja avanços na disponibilidade de dados e na construção de indicadores,
+persistem desafios relacionados à leitura e interpretação de dados estatísticos, à
+--- PAGINA 3 ---
+escolha adequada de visualizações, à adaptação da linguagem a diferentes públicos e à
+prevenção de vieses e interpretações equivocadas no uso de dados.
+Nesse sentido, a realização de um curso estruturado de Storytelling com Dados na
+Administração Pública, com abordagem aplicada ao contexto municipal, apresenta-se
+como estratégia relevante para o fortalecimento das competências analíticas,
+comunicacionais e éticas dos servidores públicos. A iniciativa contribui para a melhoria
+da qualidade dos relatórios, apresentações, painéis e materiais informativos produzidos
+pela administração, potencializando o uso de evidências na formulação e
+implementação de políticas públicas e reforçando os princípios da eficiência, da
+transparência e do interesse público.
+c) Necessidade da consultoria
+A execução das atividades previstas demanda conhecimentos especializados em
+Storytelling com Dados na Administração Pública, visualização da informação, design
+informacional, ética no uso de dados e metodologias pedagógicas aplicadas à formação
+de adultos no setor público, bem como experiência na contextualização desses
+conteúdos à realidade da administração pública e a gestão municipal.
+Considerando a complexidade técnica e pedagógica do objeto, bem como a
+necessidade de desenvolvimento de materiais estruturados, conteúdos autorais,
+roteiros de videoaulas, e projeto pedagógico completo, verifica-se a impossibilidade de
+execução integral das atividades com os recursos humanos e a capacidade operacional
+atualmente disponíveis na EMASP e no Lab11, sem prejuízo às suas atribuições
+regulares.
+Dessa forma, torna-se necessária a contratação de consultoria especializada externa,
+que atuará de forma complementar às equipes internas, assegurando a qualidade
+técnica, a consistência pedagógica e a adequada execução do curso, em conformidade
+com os padrões institucionais da Prefeitura de São Paulo e com as boas práticas
+adotadas em projetos apoiados por organismos internacionais de cooperação.
+--- PAGINA 4 ---
+Ressalta-se que não há, no quadro permanente da instituição executora
+(EMASP/SEGES), profissionais com o perfil técnico e a experiência específica necessária
+para a execução dessas atividades, o que justifica a contratação de consultoria
+especializada.
+2. ENQUADRAMENTO NO PRODOC/FIT
+Os resultados que se deseja alcançar estão dentro do Objetivo Imediato 1 do PRODOC
+em questão: “Fortalecer a abertura, o ambiente e o protagonismo da cidade de São Paulo
+na temática de inovação”, sendo:
+Resultado 1.2 - Transferência de conhecimento baseada em casos de sucesso nacionais
+e internacionais e boas práticas sobre gestão de dados para inovação e para
+aprimoramento da gestão pública na PMSP.
+Atividade 1.2.2 - Produzir estudo de viabilidade técnica e financeira para
+desenvolvimento de um ambiente de integração de dados públicos municipais e de
+outros entes federativos para inovação e para a formulação, implementação e avaliação
+de políticas públicas baseadas em evidências, considerando o contexto paulistano e
+com base em casos de sucesso nacionais e internacionais.
+3. PRODUTOS A SEREM ENTREGUES E/OU ATIVIDADES A SEREM EXECUTADAS
+Os produtos são as etapas previstas para a criação de um curso, formado por 5 módulos,
+que devem contemplar tópicos abaixo indicados, nesta ordem ou naquela indicada pelo
+consultor conforme sua visão e proposta pedagógica.
+• Público: Agentes Públicos Municipais
+• Requisitos do curso:
+o Modalidade: EAD no Ambiente Virtual de Aprendizagem da EMASP
+(tecnologia Moodle)
+o Componentes do curso:
+--- PAGINA 5 ---
+▪ Videoaulas assíncronas
+▪ Componentes pedagógicos diversos (atividades didaticamente
+propostas a partir da leitura de textos, visita a sites, da reflexão
+motivada por vídeos, podcasts, acessíveis por arquivos ou por
+links, entre outras propostas pelo consultor)
+▪ Atividades avaliativas
+Indicação das referências utilizadas na elaboração do curso
+▪ Indicação de conteúdos indicados para o aprofundamento dos
+conhecimentos de forma geral ou considerando interesses
+específicos
+• Carga horária total: Curso assíncrono de 20 horas, distribuídas em: 10 a 12 horas
+de videoaulas, 6 a 7 horas de componentes pedagógicos diversos (mídias
+diversas como textos, sites, vídeos, podcasts, acessíveis por arquivos ou por links
+textos, vídeos, PDFs e links), 2 a 3 horas de atividades avaliativas (questionários,
+envio de tarefas e provas online).
+o Módulo 1 - Introdução ao storytelling com dados no setor público
+o Módulo 2 - Fundamentos da comunicação com dados
+o Módulo 3 - Diferentes tipos de dados e suas limitações
+o Módulo 4 - Ferramentas para análise e comunicação com dados
+o Módulo 5 - Linguagem e Público
+Produto 1 – Documento técnico contendo Projeto Pedagógico
+Atividade 1.1 - Reuniões de alinhamento técnico com a equipe do Lab11 e da EMASP
+Reunião para conhecimento dos instrumentais e fluxos bem como obter
+esclarecimentos sobre diretrizes específicas para a elaboração do curso bem como de
+seus os requisitos (público, objetivos institucionais, diretrizes pedagógicas, abordagem
+metodológica, carga horária, formato).
+Atividade 1.2 - Elaboração e entrega do Projeto Pedagógico
+Elaboração do Projeto Pedagógico conforme modelo EMASP, a partir das diretrizes,
+requisitos e demais informações recebidas. Do Projeto Pedagógico constam elementos
+como a carga horária total, a estrutura modular, objetivos de aprendizagem,
+competências desenvolvidas, metodologia didático-pedagógica e aplicação prática no
+contexto municipal.
+--- PAGINA 6 ---
+Produto 2 – Documento contendo Plano de Aulas e os testes de videoaulas e de
+apresentações e de materiais gráficos
+Atividade 2.1 – Reunião técnica para apresentação da plataforma Moodle
+Participação em reunião técnica com a equipe da EMASP para apresentação da
+plataforma Moodle, com foco na estrutura do curso no ambiente virtual de aprendizagem
+e nos recursos pedagógicos utilizados pela EMASP.
+Atividade 2.2 – Elaboração do Plano de Aulas estruturado para o Moodle
+Elaboração do Plano de Aula no modelo EMASP, organizando os conteúdos pelos
+módulos e ordenando o percurso pedagógico formado pelas videoaulas e demais
+componentes a serem ofertados por meio da plataforma Moodle.
+O Plano de Aula é o instrumental central na elaboração de um curso: antecipa a
+visualização do percurso formativo. Objetivamente, aponta como deve ocorrer a
+configuração do curso no Ambiente Virtual de Aprendizagem, contemplado aspectos
+que vão do objetivo pedagógico, passando pelo detalhamento dos componentes
+pedagógicos e pelo tempo previsto para a realização de cada videoaula ou atividade.
+Atividade 2.3 – Elaboração e envio de teste de videoaula
+Elaboração e envio de teste de videoaula, com duração aproximada de até 5 minutos,
+com som e com as ferramentas audiovisuais que serão utilizadas na gravação das
+videoaulas.
+O teste será analisado em dois aspectos:
+• Estritamente técnico: qualidade de áudio e da imagem captados,
+posicionamento, iluminação etc.
+• Técnico-pedagógico: verificação da proposta do consultor para a gravação da
+videoaula. São verificadas suas opções: fará a captação de imagem e voz para
+posterior edição com a apresentação ou já fará uma gravação em que interage
+com a apresentação? O consultor pretende já fazer uma pré-edição ou mandará
+o material bruto? De acordo com essas opções e grau de conhecimento e
+familiaridade com a gravação de videoaulas, a equipe técnica da EMASP passará
+orientações bem como combinará os pontos a serem observados para o
+cumprimento das próximas etapas do trabalho.
+--- PAGINA 7 ---
+Atividade 2.4 – Elaboração e envio de teste de apresentações e materiais produzidos
+pelo consultor para o curso.
+Elaboração e envio de um trecho de apresentação a ser utilizada nas gravações das
+videoaulas bem como de materiais gráficos como apostilas, para verificação do uso
+corretos da parâmetros como organização visual da informação, quantidade de textos,
+tamanho e legibilidade de gráficos e elementos visuais, bem como adesão aos princípios
+de linguagem simples, acessibilidade e identidade institucional. A esse envio, a equipe
+EMASP responderá com orientações.
+Produto 3 – Entrega dos módulos 1 e 2 completos com videoaulas, componentes do
+percurso formativo, atividades avaliativas e roteiros para edição
+Atividade 3.1 - Envio prévio das apresentações que serão utilizadas na gravação
+Elaboração e envio de material de apresentação a ser utilizado na produção das
+videoaulas, demonstrando a organização visual, clareza da informação, uso adequado
+de textos, gráficos e elementos visuais, bem como a o uso dos princípios de linguagem
+simples, acessibilidade e identidade institucional, para validação prévia pela equipe
+EMASP.
+Atividade 3.2 – Gravação e entrega das videoaulas e roteiro de edição
+Gravação das videoaulas conforme o Plano de Aulas e diretrizes técnicas e pedagógicas
+da EMASP. A entrega dos arquivos acompanhada de roteiro com as indicações para a
+edição. Para efeitos de orientar o processo de edição, o roteiro deve indicar marcações
+de tempo, ponto de inserção de elementos gráficos, destaques visuais, gráficos,
+inserção de trechos de outros vídeos, animações e ou efeitos de transição, visando
+garantir maior eficiência, dinamismo e qualidade pedagógica da videoaula editada.
+Atividade 3.3 – Seleção, preparação e envio dos demais componentes do percurso
+formativo
+Organização e entrega dos demais componentes do curso previstos no Plano de Aula e
+ordenados conforme a lógica de navegação da plataforma. Todos os componentes
+devem estar acompanhando com os comandos ou enunciados que o procedem.
+--- PAGINA 8 ---
+Atividade 3.4 – Elaboração de atividades avaliativas
+Desenvolvimento de atividades avaliativas coerentes com os objetivos de aprendizagem
+de cada módulo. Podem, por exemplo, ser questão objetiva de múltipla escolha, estudos
+de caso, exercícios práticos ou atividades aplicadas ao contexto municipal. As questões
+objetivas devem vir acompanhadas de gabaritos e comentários sobre as alternativas
+(corretas ou incorretas) e as questões discursivas com espelho de resposta para
+consulta do cursista.
+Atividade 3.5 – Elaboração de lista de referências
+Organização e envio de listas de referências utilizadas para a elaboração do conteúdo do
+curso, incluindo legislação, normativas e orientações técnicas, priorizando conteúdos
+aplicáveis ao contexto da Prefeitura de São Paulo.
+Atividade 3.6 – Curadoria de indicações de conteúdo para aprofundamento
+Seleção de conteúdo para aprofundamento (artigos, relatórios, indicação de bases de
+dados públicas, manuais, vídeos e outros recursos pertinentes), priorizando conteúdos
+aplicáveis ao contexto da Prefeitura de São Paulo ou, eventualmente, a interesses
+específicos de grupos de alunos com focos (gestores ou assessoria do gabinete) e
+atuações em áreas diversas (Educação, Saúde etc).
+Produto 4 – Entrega dos módulos 3, 4 e 5 completos com videoaulas, componentes
+do percurso formativo, atividades avaliativas e roteiros para edição
+Atividade 4.1 - Envio prévio das apresentações que serão utilizadas na gravação
+Elaboração e envio de material de apresentação a ser utilizado na produção das
+videoaulas, demonstrando a organização visual, clareza da informação, uso adequado
+de textos, gráficos e elementos visuais, bem como a o uso dos princípios de linguagem
+simples, acessibilidade e identidade institucional, para validação prévia pela equipe
+EMASP.
+Atividade 4.2 – Gravação e entrega das videoaulas e roteiro de edição
+Gravação das videoaulas conforme o Plano de Aulas e diretrizes técnicas e pedagógicas
+da EMASP. A entrega dos arquivos acompanhada de roteiro com as indicações para a
+edição. Para efeitos de orientar o processo de edição, o roteiro deve indicar marcações
+--- PAGINA 9 ---
+de tempo, ponto de inserção de elementos gráficos, destaques visuais, gráficos,
+inserção de trechos de outros vídeos, animações e ou efeitos de transição, visando
+garantir maior eficiência, dinamismo e qualidade pedagógica da videoaula editada.
+Atividade 4.3 – Seleção, preparação e envio dos demais componentes do percurso
+formativo
+Organização e entrega dos demais componentes do curso previstos no Plano de Aula e
+ordenados conforme a lógica de navegação da plataforma. Todos os componentes
+devem estar acompanhando com os comandos ou enunciados que o procedem.
+Atividade 4.4 – Elaboração de atividades avaliativas
+Desenvolvimento de atividades avaliativas coerentes com os objetivos de aprendizagem
+de cada módulo. Podem, por exemplo, ser questão objetiva de múltipla escolha, estudos
+de caso, exercícios práticos ou atividades aplicadas ao contexto municipal. As questões
+objetivas devem vir acompanhadas de gabaritos e comentários sobre as alternativas
+(corretas ou incorretas) e as questões discursivas com espelho de resposta para
+consulta do cursista.
+Atividade 4.5 – Elaboração de lista de referências
+Organização e envio de listas de referências utilizadas para a elaboração do conteúdo do
+curso, incluindo legislação, normativas e orientações técnicas, priorizando conteúdos
+aplicáveis ao contexto da Prefeitura de São Paulo.
+Atividade 4.6 – Curadoria de indicações de conteúdo para aprofundamento
+Seleção de conteúdo para aprofundamento (artigos, relatórios, indicação de bases de
+dados públicas, manuais, vídeos e outros recursos pertinentes), priorizando conteúdos
+aplicáveis ao contexto da Prefeitura de São Paulo ou, eventualmente, a interesses
+específicos de grupos de alunos com focos (gestores ou assessoria do gabinete) e
+atuações em áreas diversas (Educação, Saúde etc).
+Produto 5 – Documento de Validação do Curso Montado no Moodle, Relatório Final
+e Recomendações
+Atividade 5.1 – Checagem técnica e pedagógica da montagem do curso
+Verificação do curso montado na plataforma, apontando em especial a correção da
+sequência didática demandada no Plano de Aulas, inserção de enunciados e
+--- PAGINA 10 ---
+orientações aos cursistas. Apontar correções relativas à previsão inicial. Sugerir
+soluções ou melhorias, que poderão ser acatadas de acordo com as possibilidades
+técnicas e o tempo disponível.
+Atividade 5.2: Realização de reunião com EMASP e Lab11 para fechamento das
+atividades
+Reunião final de alinhamento para eventuais ajustes, aprovações e finalização das
+atividades previstas.
+Atividade 5.3: Elaboração e entrega de Relatório Final contendo:
+• Síntese da execução do curso
+• Lições aprendidas
+• Recomendações para futuras edições e cursos.
+4. CRONOGRAMA DE ENTREGAS
+Parcela/Descritivo Data para Entrega
+Até 5 dias corridos a partir da assinatura do
+Produto 1 - Documento técnico
+contrato
+contendo Projeto Pedagógico
+Produto 2 - Documento
+Até 10 dias corridos a partir da assinatura do
+contendo Plano de Aulas e os
+contrato
+testes de videoaulas e de
+apresentações e de materiais
+gráficos
+Produto 3 - Entrega dos módulos
+Até 36 dias corridos a partir da assinatura do
+1 e 2 completos com videoaulas,
+contrato
+componentes do percurso
+formativo, atividades avaliativas
+e roteiros para edição
+Produto 4 - Entrega dos módulos
+3, 4 e 5 completos com Até 55 dias corridos a partir da assinatura do
+videoaulas, componentes do
+contrato
+percurso formativo, atividades
+avaliativas e roteiros para
+edição
+Até 70 dias corridos a partir da assinatura do
+Produto 5- Documento de
+contrato
+Validação do Curso Montado no
+
+[TABELA 1 da pagina 10]
+ | Parcela/Descritivo |  |  | Data para Entrega | 
+Produto 1 - Documento técnico
+contendo Projeto Pedagógico |  |  | Até 5 dias corridos a partir da assinatura do
+contrato |  | 
+Produto 2 - Documento
+contendo Plano de Aulas e os
+testes de videoaulas e de
+apresentações e de materiais
+gráficos |  |  | Até 10 dias corridos a partir da assinatura do
+contrato |  | 
+Produto 3 - Entrega dos módulos
+1 e 2 completos com videoaulas,
+componentes do percurso
+formativo, atividades avaliativas
+e roteiros para edição |  |  | Até 36 dias corridos a partir da assinatura do
+contrato |  | 
+Produto 4 - Entrega dos módulos
+3, 4 e 5 completos com
+videoaulas, componentes do
+percurso formativo, atividades
+avaliativas e roteiros para
+edição |  |  | Até 55 dias corridos a partir da assinatura do
+contrato |  | 
+Produto 5- Documento de
+Validação do Curso Montado no |  |  | Até 70 dias corridos a partir da assinatura do
+contrato |  | 
+
+--- PAGINA 11 ---
+Moodle, Relatório Final e
+Recomendações.
+5. INSUMOS
+A consultoria poderá ser realizada de maneira remota. Quaisquer gastos
+necessários para a entrega dos produtos é responsabilidade da pessoa consultora,
+previstos na remuneração total (equipamentos, internet, alimentação, habitação
+etc.). Serão fornecidos os modelos dos documentos e manuais descritos nas atividades.
+A pessoa consultora será responsável pela aquisição de equipamentos e
+softwares específicos que sejam necessários para execução das atividades da
+consultoria.
+6. REQUISITOS MÍNIMOS PARA QUALIFICAÇÃO
+6.1 Obrigatórios:
+a. Formação Acadêmica:
+Graduação em Estatística, Economia, Ciência de Dados, Ciências Sociais,
+Administração Pública, Gestão de Políticas Públicas, Comunicação Social, Jornalismo,
+Design da Informação ou áreas correlatas, devidamente reconhecida pelo MEC, e deve
+ser comprovado por meio de diploma ou certificado de conclusão de curso.
+b. Experiência profissional e/ou acadêmica comprovada:
+• Experiência profissional e/ou acadêmica, de no mínimo 3 anos de atuação,
+considerando as seguintes áreas:
+o análise e interpretação de dados quantitativos; ou
+o produção de relatórios analíticos, visualizações de dados ou painéis
+informacionais; ou
+o comunicação de resultados analíticos para públicos não técnicos.
+
+[TABELA 1 da pagina 11]
+Moodle, Relatório Final e
+Recomendações. | 
+
+--- PAGINA 12 ---
+A experiência poderá incluir atuação em institutos de pesquisa, universidades,
+consultorias, organizações da sociedade civil ou órgãos públicos.
+A comprovação de experiência profissional mínima de 3 (três) anos poderá
+abranger uma única área ou ser distribuída entre as áreas descritas.
+A experiência poderá ser comprovada por meio de declaração devidamente
+assinada por profissional competente da empresa onde prestou o serviço ou por
+meio de apresentação de contrato de trabalho contendo a descrição das
+atividades desempenhadas ou por carteira de trabalho e apresentação do
+material produzido.
+• Experiência comprovada na elaboração e/ou condução de pelo menos um
+curso, oficina, treinamento ou disciplina relacionada aos seguintes temas:
+o Storytelling com dados
+o Análise de dados
+o Visualização de dados
+o Métodos quantitativos aplicados a Políticas Públicas
+o Design de Informação
+o Uso de dados no Setor Público.
+A experiência poderá ser comprovada por meio de declaração devidamente
+assinada por profissional competente da empresa onde prestou o serviço ou por
+meio de apresentação de contrato de trabalho contendo a descrição das
+atividades desempenhadas ou por carteira de trabalho e apresentação do
+material produzido.
+6.2 Desejáveis:
+a. Experiência no setor público
+É desejável experiência profissional em órgãos da administração pública direta ou
+indireta, especialmente na elaboração de relatórios, dashboards, apresentações
+executivas ou produtos de comunicação baseados em dados, elaboração de
+--- PAGINA 13 ---
+indicadores e acompanhamento das métricas de execução e avaliação de projetos em
+programas.
+A experiência poderá ser comprovada por meio de declaração devidamente assinada por
+profissional competente da empresa onde prestou o serviço ou por meio de
+apresentação de contrato de trabalho contendo a descrição das atividades
+desempenhadas ou por carteira de trabalho e apresentação do material produzido.
+b. Experiência com dados públicos
+Experiência no uso de bases de dados públicas, tais como IBGE, PNAD, SIDRA,
+DATASUS, DataSampa, GeoSampa ou bases administrativas municipais, estaduais ou
+federais.
+A experiência poderá ser comprovada por meio de declaração devidamente assinada por
+profissional competente da empresa onde prestou o serviço ou por meio de
+apresentação de contrato de trabalho contendo a descrição das atividades
+desempenhadas ou por carteira de trabalho e apresentação do material produzido.
+As comprovações das informações declaradas deverão ser apresentadas no
+momento da entrevista.
+7. TABELA COM CRITÉRIOS DE AVALIAÇÃO CURRICULAR
+Critérios de Avaliação Técnica – Pessoa Física
+Qualificação e Experiência – PESSOA CONSULTORA
+É obrigatório graduação em [100%] 20 pontos:
+Estatística, Economia, Doutorado ou Mestrado
+Qualificação
+Ciência de Dados, Ciências (acadêmico ou
+1 do 20
+Sociais, Administração profissional), em
+candidato
+Pública, Gestão de Políticas instituição de ensino
+Públicas, Comunicação superior reconhecida pelo
+
+[TABELA 1 da pagina 13]
+ | Qualificação e Experiência – PESSOA CONSULTORA |  |  |  |  | 
+1 |  | Qualificação
+do
+candidato | É obrigatório graduação em
+Estatística, Economia,
+Ciência de Dados, Ciências
+Sociais, Administração
+Pública, Gestão de Políticas
+Públicas, Comunicação | [100%] 20 pontos:
+Doutorado ou Mestrado
+(acadêmico ou
+profissional), em
+instituição de ensino
+superior reconhecida pelo | 20 | 
+
+--- PAGINA 14 ---
+Social, Jornalismo, Design MEC, nas áreas citadas.
+da Informação ou áreas
+[85%] 17 pontos: Pós-
+correlatas, devidamente
+graduação (lato sensu), em
+reconhecida pelo MEC, e
+instituição de ensino
+deve ser comprovado por
+superior reconhecida pelo
+meio de diploma ou
+MEC, nas áreas citadas.
+certificado de conclusão de
+curso. [70%] 14 pontos:
+Graduação, em instituição
+de ensino superior
+reconhecida pelo MEC,
+nas áreas citadas.
+É obrigatória a experiência
+profissional e/ou
+acadêmica, de no mínimo 3
+anos de atuação,
+considerando as seguintes
+áreas: análise e
+interpretação de dados
+quantitativos; produção de
+relatórios analíticos,
+visualizações de dados ou
+[100%] 15 pontos: 6 ou
+painéis informacionais;
+mais anos de experiência.
+comunicação de resultados
+analíticos para públicos não
+[85%] 12,75 pontos: 4 a 5
+técnicos.
+anos de experiência.
+2 15
+A experiência poderá ser
+[70%] 10,50 pontos: 3 anos
+comprovada por meio de
+de experiência.
+declaração devidamente
+assinada por profissional
+Experiência competente da empresa
+do onde prestou o serviço ou
+candidato por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido. A comprovação
+de experiência profissional
+
+[TABELA 1 da pagina 14]
+ |  | Social, Jornalismo, Design
+da Informação ou áreas
+correlatas, devidamente
+reconhecida pelo MEC, e
+deve ser comprovado por
+meio de diploma ou
+certificado de conclusão de
+curso. | MEC, nas áreas citadas.
+[85%] 17 pontos: Pós-
+graduação (lato sensu), em
+instituição de ensino
+superior reconhecida pelo
+MEC, nas áreas citadas.
+[70%] 14 pontos:
+Graduação, em instituição
+de ensino superior
+reconhecida pelo MEC,
+nas áreas citadas. | 
+ |  | É obrigatória a experiência
+profissional e/ou
+acadêmica, de no mínimo 3
+anos de atuação,
+considerando as seguintes
+áreas: análise e
+interpretação de dados
+quantitativos; produção de
+relatórios analíticos,
+visualizações de dados ou
+painéis informacionais;
+comunicação de resultados
+analíticos para públicos não
+técnicos.
+A experiência poderá ser
+comprovada por meio de
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido. A comprovação
+de experiência profissional | [100%] 15 pontos: 6 ou
+mais anos de experiência.
+[85%] 12,75 pontos: 4 a 5
+anos de experiência.
+[70%] 10,50 pontos: 3 anos
+de experiência. | 15
+
+--- PAGINA 15 ---
+mínima de 3 (três) anos
+poderá abranger uma única
+área ou ser distribuída entre
+as áreas descritas.
+É obrigatório experiência
+comprovada na elaboração
+e/ou condução de cursos,
+oficinas, treinamentos ou
+disciplinas relacionadas a
+pelo menos um dos
+seguintes temas:
+1) storytelling com dados
+2) análise de dados;
+3) visualização de dados;
+[100%] 15 pontos: realizou
+4) design de informação;
+4 (quatro) ou mais cursos
+5) métodos quantitativos
+aplicados a políticas [85%] 12,75 pontos:
+públicas; realizou de 2 (dois) a 3
+15
+(três) cursos
+6) uso de dados no setor
+público.
+[70%] 10,50 pontos:
+realizou 1 (um) curso
+A experiência poderá ser
+comprovada por meio de
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido.
+
+[TABELA 1 da pagina 15]
+mínima de 3 (três) anos
+poderá abranger uma única
+área ou ser distribuída entre
+as áreas descritas. |  | 
+É obrigatório experiência
+comprovada na elaboração
+e/ou condução de cursos,
+oficinas, treinamentos ou
+disciplinas relacionadas a
+pelo menos um dos
+seguintes temas:
+1) storytelling com dados
+2) análise de dados;
+3) visualização de dados;
+4) design de informação;
+5) métodos quantitativos
+aplicados a políticas
+públicas;
+6) uso de dados no setor
+público.
+A experiência poderá ser
+comprovada por meio de
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido. | [100%] 15 pontos: realizou
+4 (quatro) ou mais cursos
+[85%] 12,75 pontos:
+realizou de 2 (dois) a 3
+(três) cursos
+[70%] 10,50 pontos:
+realizou 1 (um) curso | 15
+
+--- PAGINA 16 ---
+É desejável experiência
+profissional em órgãos da
+administração pública direta
+ou indireta, especialmente
+na elaboração de relatórios,
+dashboards, apresentações
+executivas ou produtos de
+comunicação baseados em [100%] 10 pontos: 02 (dois)
+dados, elaboração de ou mais anos de
+indicadores e experiência
+acompanhamento das
+métricas de execução e
+avaliação de projetos em [50%] 5 pontos: 01 (um)
+programas. ano de experiência 10
+A experiência poderá ser
+0 pontos: não possui
+comprovada por meio de
+experiência
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido.
+
+[TABELA 1 da pagina 16]
+É desejável experiência
+profissional em órgãos da
+administração pública direta
+ou indireta, especialmente
+na elaboração de relatórios,
+dashboards, apresentações
+executivas ou produtos de
+comunicação baseados em
+dados, elaboração de
+indicadores e
+acompanhamento das
+métricas de execução e
+avaliação de projetos em
+programas.
+A experiência poderá ser
+comprovada por meio de
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido. | [100%] 10 pontos: 02 (dois)
+ou mais anos de
+experiência
+[50%] 5 pontos: 01 (um)
+ano de experiência
+0 pontos: não possui
+experiência | 10
+
+--- PAGINA 17 ---
+[100%] 10 pontos:
+É desejável experiência no
+Experiência profissional
+uso de bases de dados
+e/ou acadêmica
+públicas, tais como IBGE,
+comprovada em, no
+PNAD, SIDRA, DATASUS,
+mínimo, dois (2) programas
+ObservaSampa, GeoSampa
+e/ou projetos com uso de
+ou bases administrativas
+bases de dados públicas.
+municipais, estaduais ou
+federais. [50%] 5 pontos:
+A experiência poderá ser Experiência profissional
+comprovada por meio de e/ou acadêmica
+10
+declaração devidamente comprovada em, no
+assinada por profissional mínimo, um (1) programas
+competente da empresa e/ou projetos com uso de
+onde prestou o serviço ou bases de dados públicas.
+por meio de apresentação
+0 pontos: não possuir
+de contrato de trabalho
+experiência nem
+contendo a descrição das
+profissional e nem
+atividades desempenhadas
+acadêmica em programas
+ou por carteira de trabalho e
+ou projetos que fazem o
+apresentação do material
+uso de bases de dados
+produzido.
+públicas.
+TOTAL DE PONTOS MÁXIMOS NA SOMA DE TODOS OS ITENS
+70
+(OBRIGATÓRIOS E DESEJÁVEIS)
+8. SELEÇÃO
+O processo de seleção passará por três fases:
+1) Análise prévia da inscrição e conexão com a vaga;
+2) Pontuação dos critérios de avaliação apresentados no item anterior
+3) Entrevista roteirizada:
+As 5 (cinco) pessoas candidatas mais bem classificadas na soma dos pontos na
+avaliação curricular serão convidadas para entrevista. Caso não haja 5 (cinco)
+candidaturas válidas, será assegurada a convocação mínima de 3 (três) candidatos.
+
+[TABELA 1 da pagina 17]
+ |  | É desejável experiência no
+uso de bases de dados
+públicas, tais como IBGE,
+PNAD, SIDRA, DATASUS,
+ObservaSampa, GeoSampa
+ou bases administrativas
+municipais, estaduais ou
+federais.
+A experiência poderá ser
+comprovada por meio de
+declaração devidamente
+assinada por profissional
+competente da empresa
+onde prestou o serviço ou
+por meio de apresentação
+de contrato de trabalho
+contendo a descrição das
+atividades desempenhadas
+ou por carteira de trabalho e
+apresentação do material
+produzido. | [100%] 10 pontos:
+Experiência profissional
+e/ou acadêmica
+comprovada em, no
+mínimo, dois (2) programas
+e/ou projetos com uso de
+bases de dados públicas.
+[50%] 5 pontos:
+Experiência profissional
+e/ou acadêmica
+comprovada em, no
+mínimo, um (1) programas
+e/ou projetos com uso de
+bases de dados públicas.
+0 pontos: não possuir
+experiência nem
+profissional e nem
+acadêmica em programas
+ou projetos que fazem o
+uso de bases de dados
+públicas. |  | 10
+ | TOTAL DE PONTOS MÁXIMOS NA SOMA DE TODOS OS ITENS |  |  |  | 70
+ | (OBRIGATÓRIOS E DESEJÁVEIS) |  |  |  | 
+
+--- PAGINA 18 ---
+Em caso de empate na pontuação final, será considerado como critério de desempate a
+maior pontuação obtida no requisito obrigatório relativo à experiência profissional.
+Persistindo o empate, será aplicado o critério de maior pontuação na entrevista.
+Entrevista do Candidato ou Candidata
+1 Demonstra domínio do conteúdo [100%] 10 pontos: Excelente 10
+da área de atuação e habilidade evidência de que atende ao
+para contextualizá-lo com requisito.
+exemplos práticos e atuais.
+[85%] 8,5 pontos: Forte evidência
+(domínio de conteúdo)
+de que atende ao requisito.
+[70%] 7 pontos: Evidência
+satisfatória de que atende ao
+requisito.
+2 Demonstra capacidade de [100%] 5 pontos: Excelente 5
+planejar e organizar aulas de evidência de que atende ao
+forma clara e coerente, alinhando requisito.
+objetivos, conteúdos e métodos.
+[85%] 4,25 pontos: Forte evidência
+(planejamento didático)
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito.
+3 Demonstra capacidade de [100%] 5 pontos: Excelente 5
+adaptar estratégias de ensino a evidência de que atende ao
+diferentes perfis e necessidades requisito.
+dos alunos, utilizando recursos
+[85%] 4,25 pontos: Forte evidência
+variados. (flexibilidade
+de que atende ao requisito.
+pedagógica)
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito.
+4 Demonstra capacidade de criar [100%] 5 pontos: Excelente 5
+conteúdos e roteiros claros, evidência de que atende ao
+dinâmicos e envolventes, que requisito.
+mantenham o interesse e a
+
+[TABELA 1 da pagina 18]
+Entrevista do Candidato ou Candidata |  |  | 
+1 | Demonstra domínio do conteúdo
+da área de atuação e habilidade
+para contextualizá-lo com
+exemplos práticos e atuais.
+(domínio de conteúdo) | [100%] 10 pontos: Excelente
+evidência de que atende ao
+requisito.
+[85%] 8,5 pontos: Forte evidência
+de que atende ao requisito.
+[70%] 7 pontos: Evidência
+satisfatória de que atende ao
+requisito. | 10
+2 | Demonstra capacidade de
+planejar e organizar aulas de
+forma clara e coerente, alinhando
+objetivos, conteúdos e métodos.
+(planejamento didático) | [100%] 5 pontos: Excelente
+evidência de que atende ao
+requisito.
+[85%] 4,25 pontos: Forte evidência
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito. | 5
+3 | Demonstra capacidade de
+adaptar estratégias de ensino a
+diferentes perfis e necessidades
+dos alunos, utilizando recursos
+variados. (flexibilidade
+pedagógica) | [100%] 5 pontos: Excelente
+evidência de que atende ao
+requisito.
+[85%] 4,25 pontos: Forte evidência
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito. | 5
+4 | Demonstra capacidade de criar
+conteúdos e roteiros claros,
+dinâmicos e envolventes, que
+mantenham o interesse e a | [100%] 5 pontos: Excelente
+evidência de que atende ao
+requisito. | 5
+
+--- PAGINA 19 ---
+atenção do aluno ao longo das [85%] 4,25 pontos: Forte evidência
+aulas. (engajamento no formato de que atende ao requisito.
+EAD gravado).
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito.
+5 Demonstra postura profissional e [100%] 5 pontos: Excelente 5
+comunicativa que favoreça um evidência de que atende ao
+ambiente de respeito, requisito.
+engajamento e aprendizagem.
+[85%] 4,25 pontos: Forte evidência
+(relacionamento e comunicação).
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito.
+TOTAL DE PONTOS 30
+9. LOCAL DE TRABALHO
+A execução das atividades da consultoria ocorrerá de maneira remota.
+A base de execução deste Projeto será a EMASP (R. Boa Vista, 280 - Centro Histórico de
+São Paulo, São Paulo - SP, 01014-908).
+
+[TABELA 1 da pagina 19]
+ | atenção do aluno ao longo das
+aulas. (engajamento no formato
+EAD gravado). | [85%] 4,25 pontos: Forte evidência
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito. | 
+5 | Demonstra postura profissional e
+comunicativa que favoreça um
+ambiente de respeito,
+engajamento e aprendizagem.
+(relacionamento e comunicação). | [100%] 5 pontos: Excelente
+evidência de que atende ao
+requisito.
+[85%] 4,25 pontos: Forte evidência
+de que atende ao requisito.
+[70%] 3,5 pontos: Evidência
+satisfatória de que atende ao
+requisito. | 5
+TOTAL DE PONTOS |  |  | 30

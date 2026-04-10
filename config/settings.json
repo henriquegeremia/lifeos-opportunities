@@ -1,0 +1,63 @@
+{
+  "project": "LifeOS Opportunity Monitor",
+  "version": "1.0.0",
+  "scraping": {
+    "sources": [
+      {
+        "id": "unesco_roster",
+        "name": "UNESCO Roster Brazil",
+        "url": "https://roster.brasilia.unesco.org/app/selection-process-list",
+        "enabled": true,
+        "frequency": "daily",
+        "type": "spa_playwright"
+      }
+    ],
+    "headless": true,
+    "timeout_ms": 60000,
+    "delay_between_requests_ms": 1500
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": true,
+      "token_env": "TELEGRAM_BOT_TOKEN",
+      "chat_id_env": "TELEGRAM_CHAT_ID"
+    },
+    "email": {
+      "enabled": true,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "from_env": "EMAIL_FROM",
+      "password_env": "EMAIL_APP_PASSWORD",
+      "to_env": "EMAIL_TO"
+    },
+    "linear": {
+      "enabled": true,
+      "team": "LifeOS",
+      "create_issues": true
+    }
+  },
+  "matching": {
+    "profile_keywords": [
+      "storytelling", "dados", "data", "visualização", "visualization",
+      "comunicação", "communication", "jornalismo", "journalism",
+      "gestão de projetos", "project management", "consultoria",
+      "economia criativa", "creative economy", "design",
+      "direitos humanos", "human rights", "educação", "education"
+    ],
+    "min_match_score": 0.3,
+    "exclude_keywords": [
+      "arquitetura", "engenharia civil", "bolsa família",
+      "enfermagem", "saúde", "medicina"
+    ]
+  },
+  "schedule": {
+    "daily_run_hour": 8,
+    "timezone": "America/Sao_Paulo"
+  },
+  "data": {
+    "output_dir": "data",
+    "vagas_dir": "data/vagas",
+    "keep_history": true,
+    "history_dir": "data/historico"
+  }
+}
